@@ -1,0 +1,29 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Weather Forecast</title>
+  <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+  <div class="overlay"></div>
+  <div class="weather-overlay"></div>
+
+  <div class="container">
+    <h1>🌤️ Weather Forecast</h1>
+
+    <div class="search-box">
+      <input id="cityInput" list="citySuggestions" type="text" placeholder="Enter city name" />
+      <datalist id="citySuggestions"></datalist>
+      <button id="searchBtn">Search</button>
+    </div>
+
+    <div id="weatherResult"></div>
+  </div>
+
+  <!-- Skycons (animated weather icons) -->
+  <script src="https://cdnjs.cloudflare.com/ajax/libs/skycons/1396634940/skycons.js"></script>
+  <script src="script.js"></script>
+</body>
+</html>
